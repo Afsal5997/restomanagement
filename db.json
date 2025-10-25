@@ -1,0 +1,36 @@
+{
+  "foods": [
+    {
+      "id": "7a25",
+      "name": "burger",
+      "description": "sdasds",
+      "price": "200",
+      "image": "https://www.precisionorthomd.com/wp-content/uploads/2023/10/percision-blog-header-junk-food-102323.jpg",
+      "type": "food"
+    },
+    {
+      "name": "pepsi",
+      "description": "dadadd",
+      "price": "50",
+      "image": "https://www.precisionorthomd.com/wp-content/uploads/2023/10/percision-blog-header-junk-food-102323.jpg",
+      "type": "drink",
+      "id": "7e23"
+    },
+    {
+      "name": "wdawd",
+      "description": "dawd",
+      "price": "31",
+      "image": "dadad",
+      "type": "drink",
+      "id": "0RGI0qB"
+    },
+    {
+      "name": "qeqe",
+      "description": "eeqeq",
+      "price": "2323",
+      "image": "dadada",
+      "type": "drink",
+      "id": "Q6knSz7"
+    }
+  ]
+}
